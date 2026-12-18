@@ -1,0 +1,4281 @@
+/* ANA PORTFOLYO */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5f2;
+    color: #333;
+}
+
+header {
+    background-color: #352b38;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    color: #f2c6d2;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+}
+
+nav a:hover {
+    color: #f2c6d2;
+}
+
+.hero {
+    background: linear-gradient(135deg, #49384d, #a77b91);
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.hero-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #f2c6d2;
+    color: #352b38;
+    padding: 13px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 60px 8%;
+}
+
+section h2 {
+    text-align: center;
+    color: #49384d;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.about {
+    background-color: white;
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills span {
+    background-color: #eadce5;
+    color: #49384d;
+    padding: 15px 25px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.projects {
+    background-color: #f8f5f2;
+}
+
+.description {
+    text-align: center;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 22px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+}
+
+.project-image {
+    height: 165px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+}
+
+.pink { background-color: #f6dce5; }
+.blue { background-color: #dce8f5; }
+.turquoise { background-color: #cce9ed; }
+.brown { background-color: #ead8c6; }
+.cream { background-color: #e9e1d5; }
+.purple { background-color: #e4dfef; }
+.green { background-color: #d8e8dd; }
+.yellow { background-color: #f4e5cc; }
+
+.project-card h3 {
+    color: #49384d;
+    margin: 20px 10px 10px;
+}
+
+.project-card p {
+    color: #777;
+    font-size: 14px;
+    padding: 0 15px;
+    min-height: 40px;
+    line-height: 1.5;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: #49384d;
+    color: white;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 20px;
+}
+
+.project-card a:hover {
+    background-color: #a77b91;
+}
+
+.contact {
+    background-color: white;
+    text-align: center;
+}
+
+footer {
+    background-color: #352b38;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+}
+
+
+/* ===== PROJECT STYLES ===== */
+
+
+body[data-project="hafta-3-deniz-alti"] * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body[data-project="hafta-3-deniz-alti"] {
+    scroll-behavior: smooth;
+}
+
+body[data-project="hafta-3-deniz-alti"] {
+    font-family: "Poppins", sans-serif;
+    color: #17384b;
+    background: #f3fbff;
+}
+
+body[data-project="hafta-3-deniz-alti"] header {
+    width: 100%;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #062f46;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+body[data-project="hafta-3-deniz-alti"] .logo {
+    font-size: 23px;
+    color: white;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+body[data-project="hafta-3-deniz-alti"] nav {
+    display: flex;
+    gap: 28px;
+}
+
+body[data-project="hafta-3-deniz-alti"] nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+
+body[data-project="hafta-3-deniz-alti"] nav a:hover {
+    color: #53d6e8;
+}
+
+body[data-project="hafta-3-deniz-alti"] .menu-btn {
+    display: none;
+    border: 0;
+    background: none;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+body[data-project="hafta-3-deniz-alti"] .hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(0,30,52,.85), rgba(0,30,52,.15)),
+        url("https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=1800&q=90");
+    background-position: center;
+    background-size: cover;
+}
+
+body[data-project="hafta-3-deniz-alti"] .hero-content {
+    max-width: 650px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .small-title {
+    color: #00a9bd;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .hero .small-title {
+    color: #77f0f1;
+}
+
+body[data-project="hafta-3-deniz-alti"] .hero h1 {
+    font-size: clamp(40px, 6vw, 70px);
+    line-height: 1.15;
+    margin: 22px 0;
+}
+
+body[data-project="hafta-3-deniz-alti"] .hero h1 span {
+    color: #55dce7;
+}
+
+body[data-project="hafta-3-deniz-alti"] .hero p {
+    max-width: 530px;
+    line-height: 1.9;
+    color: #e4f6fa;
+    margin-bottom: 30px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .main-btn {
+    display: inline-block;
+    padding: 14px 27px;
+    background: #00a9bd;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+body[data-project="hafta-3-deniz-alti"] .main-btn:hover {
+    background: #087b91;
+    transform: translateY(-3px);
+}
+
+body[data-project="hafta-3-deniz-alti"] .intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+    padding: 100px 10%;
+}
+
+body[data-project="hafta-3-deniz-alti"] .intro-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px #0a4d6430;
+}
+
+body[data-project="hafta-3-deniz-alti"] .intro-text h2, body[data-project="hafta-3-deniz-alti"] .protect-text h2 {
+    font-size: 35px;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+body[data-project="hafta-3-deniz-alti"] .intro-text p, body[data-project="hafta-3-deniz-alti"] .protect-text p {
+    color: #607985;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .creatures {
+    padding: 85px 8%;
+    background: #e8f7fc;
+}
+
+body[data-project="hafta-3-deniz-alti"] .section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .section-heading h2 {
+    font-size: 35px;
+    margin: 12px 0;
+    color: #073b56;
+}
+
+body[data-project="hafta-3-deniz-alti"] .section-heading p {
+    color: #66808d;
+}
+
+body[data-project="hafta-3-deniz-alti"] .filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .filter {
+    border: 1px solid #00a9bd;
+    background: white;
+    color: #087b91;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: .3s;
+}
+
+body[data-project="hafta-3-deniz-alti"] .filter.active, body[data-project="hafta-3-deniz-alti"] .filter:hover {
+    background: #087b91;
+    color: white;
+}
+
+body[data-project="hafta-3-deniz-alti"] .search-area {
+    max-width: 430px;
+    margin: 0 auto 35px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .search-area input {
+    width: 100%;
+    padding: 14px 20px;
+    border: 1px solid #c8e2eb;
+    border-radius: 30px;
+    outline: none;
+    font-family: inherit;
+}
+
+body[data-project="hafta-3-deniz-alti"] .search-area input:focus {
+    border-color: #00a9bd;
+}
+
+body[data-project="hafta-3-deniz-alti"] .card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .animal-card {
+    background: white;
+    border-radius: 17px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px #16445b12;
+    transition: .35s;
+}
+
+body[data-project="hafta-3-deniz-alti"] .animal-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px #16445b25;
+}
+
+body[data-project="hafta-3-deniz-alti"] .animal-card img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: .4s;
+}
+
+body[data-project="hafta-3-deniz-alti"] .animal-card:hover img {
+    transform: scale(1.04);
+}
+
+body[data-project="hafta-3-deniz-alti"] .card-info {
+    padding: 22px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .card-info span {
+    color: #00a9bd;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .card-info h3 {
+    margin: 8px 0;
+    color: #073b56;
+}
+
+body[data-project="hafta-3-deniz-alti"] .card-info p {
+    color: #708692;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .detail-btn {
+    border: none;
+    background: none;
+    color: #008ca3;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+body[data-project="hafta-3-deniz-alti"] .no-result {
+    text-align: center;
+    color: #607985;
+    display: none;
+    padding: 30px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .ocean-facts {
+    padding: 85px 8%;
+}
+
+body[data-project="hafta-3-deniz-alti"] .fact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .fact {
+    text-align: center;
+    background: white;
+    padding: 35px 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px #16445b12;
+}
+
+body[data-project="hafta-3-deniz-alti"] .fact div {
+    font-size: 45px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .fact h3 {
+    margin: 15px 0 10px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .fact p {
+    color: #708692;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+body[data-project="hafta-3-deniz-alti"] .protect {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+    padding: 80px 10%;
+    background: #e8f7fc;
+}
+
+body[data-project="hafta-3-deniz-alti"] .protect-image img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .protect-text ul {
+    list-style: none;
+    line-height: 2.5;
+    color: #276579;
+    margin-top: 15px;
+}
+
+body[data-project="hafta-3-deniz-alti"] footer {
+    text-align: center;
+    padding: 45px 20px;
+    background: #062f46;
+    color: white;
+}
+
+body[data-project="hafta-3-deniz-alti"] footer h2 {
+    margin-bottom: 10px;
+}
+
+body[data-project="hafta-3-deniz-alti"] footer p {
+    color: #c5e6ed;
+    font-size: 14px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .copyright {
+    margin-top: 25px;
+    font-size: 12px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background: #001b2bd9;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .modal.show {
+    display: flex;
+}
+
+body[data-project="hafta-3-deniz-alti"] .modal-box {
+    position: relative;
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 40px;
+    border-radius: 20px;
+    animation: appear .3s ease;
+}
+
+body[data-project="hafta-3-deniz-alti"] .modal-box h2 {
+    color: #087b91;
+    margin-bottom: 15px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .modal-box p {
+    color: #607985;
+    line-height: 1.9;
+}
+
+body[data-project="hafta-3-deniz-alti"] .close-modal {
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    border: none;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #087b91;
+}
+
+@keyframes appear {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+body[data-project="hafta-3-deniz-alti"] #topBtn {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #00a9bd;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 23px;
+    cursor: pointer;
+    z-index: 90;
+}
+
+@media (max-width: 900px) {
+    body[data-project="hafta-3-deniz-alti"] .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    body[data-project="hafta-3-deniz-alti"] .intro, body[data-project="hafta-3-deniz-alti"] .protect {
+        gap: 30px;
+        padding: 65px 6%;
+    }
+}
+
+@media (max-width: 650px) {
+    body[data-project="hafta-3-deniz-alti"] header {
+        padding: 16px 5%;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] .menu-btn {
+        display: block;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #062f46;
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] nav.open {
+        display: flex;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] .hero {
+        min-height: 540px;
+        padding: 60px 7%;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] .intro, body[data-project="hafta-3-deniz-alti"] .protect {
+        grid-template-columns: 1fr;
+        padding: 60px 7%;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] .intro-image img, body[data-project="hafta-3-deniz-alti"] .protect-image img {
+        height: 260px;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] .card-grid, body[data-project="hafta-3-deniz-alti"] .fact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] .creatures, body[data-project="hafta-3-deniz-alti"] .ocean-facts {
+        padding: 65px 6%;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] .section-heading h2, body[data-project="hafta-3-deniz-alti"] .intro-text h2, body[data-project="hafta-3-deniz-alti"] .protect-text h2 {
+        font-size: 28px;
+    }
+}
+
+
+/* ===== PROJECT STYLES ===== */
+
+body[data-project="hafta-4-kahve-kosesi"] .bg-kahve { background-color: #3b2a1e; }
+body[data-project="hafta-4-kahve-kosesi"] .bg-hero { background-color: #c8a27a; }
+
+/* ===== PROJECT STYLES ===== */
+
+body[data-project="hafta-5-kahve-sepeti"] *, body[data-project="hafta-5-kahve-sepeti"] *::before, body[data-project="hafta-5-kahve-sepeti"] *::after { box-sizing: border-box; }
+body[data-project="hafta-5-kahve-sepeti"] {
+ margin: 0;
+ font-family: system-ui, Arial, sans-serif;
+ line-height: 1.5;
+ color: #2b2118;
+ background: #faf6f1;
+}
+body[data-project="hafta-5-kahve-sepeti"] .kap { width: min(100% - 2rem, 1100px); margin-inline: auto; }
+body[data-project="hafta-5-kahve-sepeti"] .ust { background: #3b2a1e; color: #fff; }
+body[data-project="hafta-5-kahve-sepeti"] .ust .kap {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 0.5rem;
+ padding: 1rem 0;
+}
+body[data-project="hafta-5-kahve-sepeti"] .logo { font-size: 1.5rem; font-weight: 700; }
+body[data-project="hafta-5-kahve-sepeti"] .sepet { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem; }
+body[data-project="hafta-5-kahve-sepeti"] #temizle { padding: 0.25rem 0.75rem; border: 0; border-radius: 6px; background: #c8a27a; cursor: pointer; }
+body[data-project="hafta-5-kahve-sepeti"] main { padding: 2rem 0; }
+body[data-project="hafta-5-kahve-sepeti"] .kartlar { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+body[data-project="hafta-5-kahve-sepeti"] .kart { background: #fff; padding: 1.25rem; border: 2px solid #e6dccf; border-radius: 12px; }
+body[data-project="hafta-5-kahve-sepeti"] .kart h3 { margin: 0 0 0.25rem; }
+body[data-project="hafta-5-kahve-sepeti"] .kart p { margin: 0 0 0.75rem; }
+body[data-project="hafta-5-kahve-sepeti"] .ekle { padding: 0.4rem 1rem; border: 0; border-radius: 6px; background: #3b2a1e; color: #fff; cursor:
+pointer; }
+body[data-project="hafta-5-kahve-sepeti"] .kart.secili { border-color: #c8a27a; background: #fff7ec; }
+@media (min-width: 600px) {
+ body[data-project="hafta-5-kahve-sepeti"] .kartlar { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 900px) {
+ body[data-project="hafta-5-kahve-sepeti"] .ust .kap { flex-direction: row; justify-content: space-between; }
+ body[data-project="hafta-5-kahve-sepeti"] .kartlar { grid-template-columns: repeat(3, 1fr); }
+}
+body[data-project="hafta-5-kahve-sepeti"] .filtreler { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+body[data-project="hafta-5-kahve-sepeti"] .filtre { padding: 0.4rem 1rem; border: 2px solid #3b2a1e; border-radius: 20px; background: #fff; cursor:
+pointer; }
+body[data-project="hafta-5-kahve-sepeti"] .filtre.aktif { background: #3b2a1e; color: #fff; }
+body[data-project="hafta-5-kahve-sepeti"] .detay-dugme { margin-left: 0.5rem; padding: 0.4rem 1rem; border: 2px solid #c8a27a; border-radius: 6px;
+background: #fff; cursor: pointer; }
+body[data-project="hafta-5-kahve-sepeti"] .detay { display: none; margin: 0.75rem 0 0; color: #6b5a4a; }
+
+
+/* ===== PROJECT STYLES ===== */
+
+
+/* GENEL AYARLAR */
+
+body[data-project="hafta-6-isparta-gulleri"] * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] {
+    font-family: "DM Sans", sans-serif;
+    color: #34312f;
+    background: #fffdfb;
+    line-height: 1.7;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] a {
+    text-decoration: none;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .section {
+    padding: 100px 8%;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .small-title {
+    color: #a64d66;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .section-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 40px;
+    color: #354b3d;
+    margin: 12px 0;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .section-heading p {
+    color: #777;
+}
+
+
+/* MENÜ */
+
+body[data-project="hafta-6-isparta-gulleri"] .header {
+    background: #fffdfb;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .navbar {
+    min-height: 75px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .logo {
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+    color: #a64d66;
+    font-weight: bold;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .logo span {
+    font-size: 25px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .nav-links a {
+    color: #444;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .nav-links a:hover {
+    color: #bd617b;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #a64d66;
+}
+
+
+/* ANA SAYFA */
+
+body[data-project="hafta-6-isparta-gulleri"] .hero {
+    height: 650px;
+    min-height: 550px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+
+    background:
+    linear-gradient(90deg,
+    rgba(20,35,24,0.80),
+    rgba(20,35,24,0.15)),
+    url("https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=2000&q=90");
+
+    background-size: cover;
+    background-position: center;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .hero-content {
+    max-width: 650px;
+    color: white;
+    animation: fadeIn 1.2s ease;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .hero-content .small-title {
+    color: #f5c5ce;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .hero-content h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .hero-content p {
+    font-size: 17px;
+    max-width: 520px;
+    margin-bottom: 35px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .main-btn {
+    display: inline-block;
+    background: #a64d66;
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .main-btn:hover {
+    background: #753348;
+    transform: translateY(-3px);
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .main-btn span {
+    margin-left: 12px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .hero-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 10%;
+    right: 10%;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+
+/* TANIŞMA BÖLÜMÜ */
+
+body[data-project="hafta-6-isparta-gulleri"] .intro-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .intro-image img {
+    height: 470px;
+    border-radius: 5px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .intro-text h3 {
+    font-family: "Playfair Display", serif;
+    color: #354b3d;
+    font-size: 34px;
+    margin: 15px 0 20px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .intro-text p {
+    color: #777;
+    margin-bottom: 18px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .text-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: #a64d66;
+    font-weight: bold;
+}
+
+
+/* BİLGİ KARTLARI */
+
+body[data-project="hafta-6-isparta-gulleri"] .facts {
+    background: #f7f1ed;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .fact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .fact-card {
+    background: white;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 8px;
+    transition: 0.3s;
+    border-bottom: 3px solid transparent;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .fact-card:hover {
+    transform: translateY(-8px);
+    border-bottom-color: #a64d66;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.07);
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .fact-icon {
+    font-size: 40px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .fact-card h3 {
+    color: #354b3d;
+    margin: 15px 0 10px;
+    font-family: "Playfair Display", serif;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .fact-card p {
+    font-size: 14px;
+    color: #777;
+}
+
+
+/* TARİHÇE */
+
+body[data-project="hafta-6-isparta-gulleri"] .history {
+    background: #fffdfb;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .history-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .history-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 40px;
+    color: #354b3d;
+    margin: 20px 0;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .history-content p {
+    color: #777;
+    margin-bottom: 18px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .history-image img {
+    height: 430px;
+    border-radius: 6px;
+}
+
+
+/* HASAT */
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest {
+    background: #f7f1ed;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest-card {
+    background: white;
+    overflow: hidden;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest-card img {
+    height: 220px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest-info {
+    padding: 25px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest-info span {
+    color: #a64d66;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest-info h3 {
+    font-family: "Playfair Display", serif;
+    color: #354b3d;
+    margin: 10px 0;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest-info p {
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* GÜL ÜRÜNLERİ */
+
+body[data-project="hafta-6-isparta-gulleri"] .products {
+    background: #fffdfb;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .product-card {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .product-card:hover {
+    transform: translateY(-8px);
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .product-card img {
+    height: 280px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .product-info {
+    padding: 25px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .product-info h3 {
+    font-family: "Playfair Display", serif;
+    color: #354b3d;
+    margin-bottom: 10px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .product-info p {
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* FOTOĞRAF GALERİSİ */
+
+body[data-project="hafta-6-isparta-gulleri"] .gallery {
+    background: #f7f1ed;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .gallery-grid img {
+    height: 280px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .gallery-grid img:hover {
+    transform: scale(1.03);
+    filter: brightness(0.85);
+}
+
+
+/* ISPARTA TANITIM */
+
+body[data-project="hafta-6-isparta-gulleri"] .city {
+    background:
+    linear-gradient(rgba(24,45,32,0.78), rgba(24,45,32,0.78)),
+    url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 130px 15%;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .city-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .city-content p {
+    max-width: 750px;
+    margin: 15px auto;
+    color: #eeeeee;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .city .main-btn {
+    margin-top: 25px;
+}
+
+
+/* SIK SORULAN SORULAR */
+
+body[data-project="hafta-6-isparta-gulleri"] .faq-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .faq-item {
+    border-bottom: 1px solid #e8deda;
+    margin-bottom: 12px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .faq-question {
+    width: 100%;
+    background: white;
+    border: none;
+    padding: 22px 15px;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #354b3d;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .faq-question span {
+    font-size: 25px;
+    color: #a64d66;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .faq-answer p {
+    padding: 0 15px 20px;
+    color: #777;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .faq-item.active .faq-answer {
+    max-height: 200px;
+}
+
+
+/* İLETİŞİM */
+
+body[data-project="hafta-6-isparta-gulleri"] .contact {
+    background: #f7f1ed;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .contact-form {
+    max-width: 650px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: white;
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .contact-form label {
+    font-weight: bold;
+    color: #354b3d;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .contact-form input, body[data-project="hafta-6-isparta-gulleri"] .contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .contact-form input:focus, body[data-project="hafta-6-isparta-gulleri"] .contact-form textarea:focus {
+    border-color: #a64d66;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .contact-form textarea {
+    resize: vertical;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] #formMessage {
+    color: #47734e;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+/* FOTOĞRAF BÜYÜTME */
+
+body[data-project="hafta-6-isparta-gulleri"] .lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.92);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    padding: 30px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .lightbox.show {
+    display: flex;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .lightbox img {
+    max-width: 850px;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .close-lightbox {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    font-size: 45px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+
+/* YUKARI ÇIK */
+
+body[data-project="hafta-6-isparta-gulleri"] #backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: #a64d66;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    display: none;
+    z-index: 999;
+    transition: 0.3s;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] #backToTop:hover {
+    background: #753348;
+    transform: translateY(-4px);
+}
+
+
+/* FOOTER */
+
+body[data-project="hafta-6-isparta-gulleri"] .footer {
+    background: #263b30;
+    color: white;
+    padding: 65px 8% 20px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 40px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .footer h3 {
+    font-family: "Playfair Display", serif;
+    color: #f1b8c6;
+    margin-bottom: 15px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .footer h4 {
+    margin-bottom: 15px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .footer p, body[data-project="hafta-6-isparta-gulleri"] .footer a {
+    color: #d3d9d4;
+    font-size: 14px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .footer a {
+    display: block;
+    margin: 10px 0;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .footer a:hover {
+    color: #f1b8c6;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #506155;
+}
+
+
+/* ANİMASYON */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* TABLET UYUMLULUK */
+
+@media (max-width: 1000px) {
+
+    body[data-project="hafta-6-isparta-gulleri"] .fact-grid, body[data-project="hafta-6-isparta-gulleri"] .harvest-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .nav-links {
+        gap: 12px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .nav-links a {
+        font-size: 12px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .intro-content, body[data-project="hafta-6-isparta-gulleri"] .history-content {
+        gap: 30px;
+    }
+}
+
+
+/* TELEFON UYUMLULUK */
+
+@media (max-width: 700px) {
+
+    body[data-project="hafta-6-isparta-gulleri"] .navbar {
+        padding: 0 6%;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .menu-btn {
+        display: block;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .nav-links {
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #fffdfb;
+        flex-direction: column;
+        gap: 0;
+        display: none;
+        padding: 10px 6%;
+        box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .nav-links.active {
+        display: flex;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .nav-links li {
+        padding: 12px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .nav-links a {
+        font-size: 15px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .hero {
+        height: 600px;
+        padding: 0 7%;
+        background-position: center;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .hero-content h1 {
+        font-size: 42px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .hero-content p {
+        font-size: 15px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .hero-bottom {
+        left: 7%;
+        right: 7%;
+        font-size: 9px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .section {
+        padding: 70px 6%;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .section-heading h2 {
+        font-size: 31px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .intro-content, body[data-project="hafta-6-isparta-gulleri"] .history-content {
+        grid-template-columns: 1fr;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .intro-image img, body[data-project="hafta-6-isparta-gulleri"] .history-image img {
+        height: 300px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .intro-text h3, body[data-project="hafta-6-isparta-gulleri"] .history-content h2 {
+        font-size: 30px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .fact-grid, body[data-project="hafta-6-isparta-gulleri"] .harvest-grid {
+        grid-template-columns: 1fr;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .gallery-grid img {
+        height: 170px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .city {
+        padding: 85px 7%;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .city-content h2 {
+        font-size: 34px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .contact-form {
+        padding: 22px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+}
+
+
+/* ===== PROJECT STYLES ===== */
+
+
+body[data-project="hafta-7-son"] * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body[data-project="hafta-7-son"] {
+    --pembe: #e7a0bd;
+    --koyu: #b95e86;
+    --acik: #fff1f6;
+    --yazi: #594650;
+}
+
+body[data-project="hafta-7-son"] {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #fffafd;
+    color: var(--yazi);
+}
+
+/* MENÜ */
+
+body[data-project="hafta-7-son"] header {
+    background: white;
+    padding: 23px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    box-shadow: 0 3px 15px #e9c5d633;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+body[data-project="hafta-7-son"] .logo {
+    color: var(--koyu);
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+body[data-project="hafta-7-son"] .logo span {
+    color: #e6a5bf;
+}
+
+body[data-project="hafta-7-son"] nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+body[data-project="hafta-7-son"] nav a {
+    text-decoration: none;
+    color: #604a55;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+body[data-project="hafta-7-son"] nav a:hover {
+    color: #d36e9b;
+}
+
+/* ANA SAYFA */
+
+body[data-project="hafta-7-son"] .hero {
+    min-height: 580px;
+    background:
+        linear-gradient(90deg, rgba(255,240,246,.96),
+        rgba(255,240,246,.55), rgba(255,240,246,.05)),
+        url("https://m.esteelauder.co.uk/media/export/cms_2.0/discover/AERIN_Rose_Ritual/GLO265-Discover-AERIN_January_Article-main.jpg")
+        center 48% / cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+}
+
+body[data-project="hafta-7-son"] .hero-yazi {
+    max-width: 570px;
+}
+
+body[data-project="hafta-7-son"] .etiket {
+    color: #b95e86;
+    font-size: 13px;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+body[data-project="hafta-7-son"] .hero h1 {
+    color: #9e4c70;
+    font-family: Georgia, serif;
+    font-size: 62px;
+    line-height: 1.2;
+    margin: 22px 0;
+}
+
+body[data-project="hafta-7-son"] .hero-yazi p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    max-width: 430px;
+}
+
+body[data-project="hafta-7-son"] .buton {
+    display: inline-block;
+    background: #cf7fa1;
+    color: white;
+    text-decoration: none;
+    padding: 15px 38px;
+    border-radius: 30px;
+    transition: .3s;
+    font-weight: bold;
+}
+
+body[data-project="hafta-7-son"] .buton:hover {
+    background: #a94d76;
+    transform: translateY(-4px);
+}
+
+/* TANITIM */
+
+body[data-project="hafta-7-son"] .tanitim {
+    background: white;
+    text-align: center;
+    padding: 75px 10%;
+}
+
+body[data-project="hafta-7-son"] .tanitim span {
+    color: #d184a5;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+body[data-project="hafta-7-son"] .tanitim h2 {
+    color: #ae587f;
+    font-family: Georgia, serif;
+    font-size: 33px;
+    margin: 20px 0;
+}
+
+body[data-project="hafta-7-son"] .tanitim p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 2;
+    font-size: 16px;
+}
+
+/* BÖLÜMLER */
+
+body[data-project="hafta-7-son"] .bolum {
+    padding: 80px 7%;
+    text-align: center;
+    background: #fffafd;
+}
+
+body[data-project="hafta-7-son"] .pembe {
+    background: #fff0f5;
+}
+
+body[data-project="hafta-7-son"] .baslik {
+    margin-bottom: 45px;
+}
+
+body[data-project="hafta-7-son"] .baslik span {
+    color: #d184a5;
+    font-size: 12px;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+body[data-project="hafta-7-son"] .baslik h2 {
+    color: #ae587f;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+body[data-project="hafta-7-son"] .baslik p {
+    color: #846f7a;
+    font-size: 16px;
+}
+
+/* KARTLAR */
+
+body[data-project="hafta-7-son"] .kartlar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+body[data-project="hafta-7-son"] .kart {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 22px #d99ab51c;
+    transition: .4s;
+    text-align: left;
+}
+
+body[data-project="hafta-7-son"] .kart:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 12px 30px #d99ab544;
+}
+
+body[data-project="hafta-7-son"] .kart img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    display: block;
+    transition: .5s;
+}
+
+body[data-project="hafta-7-son"] .kart:hover img {
+    transform: scale(1.04);
+}
+
+body[data-project="hafta-7-son"] .kart h3 {
+    color: #b95e86;
+    font-size: 21px;
+    padding: 20px 22px 8px;
+}
+
+body[data-project="hafta-7-son"] .kart p {
+    color: #786772;
+    line-height: 1.8;
+    font-size: 15px;
+    padding: 0 22px 25px;
+}
+
+/* MAKYAJ */
+
+body[data-project="hafta-7-son"] .makyaj-alani {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+    max-width: 1100px;
+    margin: auto;
+    text-align: left;
+}
+
+body[data-project="hafta-7-son"] .makyaj-alani img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px #d99ab533;
+}
+
+body[data-project="hafta-7-son"] .makyaj-yazi h3 {
+    color: #b95e86;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+body[data-project="hafta-7-son"] .makyaj-yazi p {
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+body[data-project="hafta-7-son"] .makyaj-yazi ul {
+    list-style: none;
+}
+
+body[data-project="hafta-7-son"] .makyaj-yazi li {
+    padding: 13px 0;
+    border-bottom: 1px solid #f1d5e1;
+    color: #765a68;
+}
+
+/* ALT SÖZ */
+
+body[data-project="hafta-7-son"] .soz {
+    background: linear-gradient(120deg, #eab4ca, #c87599);
+    text-align: center;
+    color: white;
+    padding: 75px 15px;
+}
+
+body[data-project="hafta-7-son"] .soz h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+body[data-project="hafta-7-son"] .soz p {
+    font-size: 17px;
+}
+
+/* FOOTER */
+
+body[data-project="hafta-7-son"] footer {
+    text-align: center;
+    padding: 50px 20px;
+    background: white;
+}
+
+body[data-project="hafta-7-son"] footer h2 {
+    color: #b95e86;
+    font-size: 28px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+body[data-project="hafta-7-son"] footer p {
+    color: #806b76;
+    margin: 12px 0;
+}
+
+body[data-project="hafta-7-son"] .copyright {
+    border-top: 1px solid #f1dce5;
+    padding-top: 20px;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    body[data-project="hafta-7-son"] header {
+        justify-content: center;
+    }
+
+    body[data-project="hafta-7-son"] nav {
+        justify-content: center;
+    }
+
+    body[data-project="hafta-7-son"] .kartlar {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    body[data-project="hafta-7-son"] .hero h1 {
+        font-size: 48px;
+    }
+}
+
+/* TELEFON */
+
+@media (max-width: 600px) {
+    body[data-project="hafta-7-son"] .hero {
+        min-height: 450px;
+        padding: 45px 7%;
+        background-position: 60% center;
+    }
+
+    body[data-project="hafta-7-son"] .hero h1 {
+        font-size: 39px;
+    }
+
+    body[data-project="hafta-7-son"] .hero-yazi p {
+        font-size: 15px;
+    }
+
+    body[data-project="hafta-7-son"] .kartlar, body[data-project="hafta-7-son"] .makyaj-alani {
+        grid-template-columns: 1fr;
+    }
+
+    body[data-project="hafta-7-son"] .makyaj-alani img {
+        height: 300px;
+    }
+
+    body[data-project="hafta-7-son"] .baslik h2 {
+        font-size: 29px;
+    }
+
+    body[data-project="hafta-7-son"] nav {
+        gap: 13px;
+    }
+
+    body[data-project="hafta-7-son"] nav a {
+        font-size: 12px;
+    }
+
+    body[data-project="hafta-7-son"] .logo {
+        font-size: 23px;
+    }
+}
+
+
+/* ===== PROJECT STYLES ===== */
+
+
+/* GENEL SAYFA AYARLARI */
+
+body[data-project="hafta-9-urun-sayfasi"] {
+    scroll-behavior: smooth;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] section {
+    scroll-margin-top: 70px;
+}
+
+
+/* ÜST MENÜ */
+
+body[data-project="hafta-9-urun-sayfasi"] .navbar-brand {
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .nav-link {
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .nav-link:hover {
+    color: #0d6efd;
+}
+
+
+/* SLAYT ALANI */
+
+body[data-project="hafta-9-urun-sayfasi"] .slide {
+    height: 70vh;
+    min-height: 360px;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .slide-one {
+    background: linear-gradient(135deg, #09203f, #537895);
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .slide-two {
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .slide-three {
+    background: linear-gradient(135deg, #134e5e, #71b280);
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .carousel-caption {
+    bottom: 25%;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .carousel-caption h2 {
+    text-shadow: 2px 2px 5px #000000;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .carousel-caption p {
+    font-size: 20px;
+    text-shadow: 1px 1px 4px #000000;
+}
+
+
+/* BÖLÜM BAŞLIKLARI */
+
+body[data-project="hafta-9-urun-sayfasi"] section h2 {
+    font-weight: bold;
+    color: #12345a;
+}
+
+
+/* ÜRÜN ÖZELLİKLERİ */
+
+body[data-project="hafta-9-urun-sayfasi"] #ozellikler .col {
+    padding: 20px;
+    transition: 0.3s;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] #ozellikler .col:hover {
+    transform: translateY(-8px);
+}
+
+body[data-project="hafta-9-urun-sayfasi"] #ozellikler i {
+    font-size: 45px;
+}
+
+
+/* FİYAT KARTLARI */
+
+body[data-project="hafta-9-urun-sayfasi"] .card {
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .card-header {
+    font-weight: bold;
+    padding: 15px;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .card-body h3 {
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .card-body li {
+    padding: 8px;
+}
+
+
+/* KARŞILAŞTIRMA TABLOSU */
+
+body[data-project="hafta-9-urun-sayfasi"] .table {
+    border: 1px solid #dddddd;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .table th, body[data-project="hafta-9-urun-sayfasi"] .table td {
+    padding: 15px;
+}
+
+
+/* SIK SORULAN SORULAR */
+
+body[data-project="hafta-9-urun-sayfasi"] .accordion-button {
+    font-weight: bold;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .accordion-button:not(.collapsed) {
+    background-color: #dceaff;
+    color: #0d6efd;
+}
+
+
+/* FOOTER */
+
+body[data-project="hafta-9-urun-sayfasi"] footer a {
+    text-decoration: none;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] footer a:hover {
+    text-decoration: underline;
+    color: #ffc107 !important;
+}
+
+
+/* SİPARİŞ FORMU */
+
+body[data-project="hafta-9-urun-sayfasi"] .modal-content {
+    border-radius: 15px;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .modal-header {
+    background-color: #0d6efd;
+    color: white;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .modal-header .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+
+/* MOBİL UYUMLULUK */
+
+@media (max-width: 768px) {
+
+    body[data-project="hafta-9-urun-sayfasi"] .slide {
+        height: 400px;
+    }
+
+    body[data-project="hafta-9-urun-sayfasi"] .carousel-caption {
+        bottom: 20%;
+    }
+
+    body[data-project="hafta-9-urun-sayfasi"] .carousel-caption h2 {
+        font-size: 28px;
+    }
+
+    body[data-project="hafta-9-urun-sayfasi"] .carousel-caption p {
+        font-size: 16px;
+    }
+
+    body[data-project="hafta-9-urun-sayfasi"] section h2 {
+        font-size: 25px;
+    }
+
+}
+
+
+/* ===== PROJECT STYLES ===== */
+
+body[data-project="hafta-11-not-listesi"] *, body[data-project="hafta-11-not-listesi"] *::before, body[data-project="hafta-11-not-listesi"] *::after { box-sizing: border-box; }
+body[data-project="hafta-11-not-listesi"] {
+ margin: 0;
+ padding: 1rem;
+ font-family: system-ui, Arial, sans-serif;
+ line-height: 1.5;
+ color: #2b2118;
+ background: #faf6f1;
+}
+body[data-project="hafta-11-not-listesi"] .kutu { width: min(100%, 560px); margin: 2rem auto; padding: 1.5rem; background: #fff; border: 2px solid
+#e6dccf; border-radius: 12px; }
+body[data-project="hafta-11-not-listesi"] h1 { margin: 0 0 1rem; font-size: 1.6rem; }
+body[data-project="hafta-11-not-listesi"] #form { display: flex; gap: 0.5rem; }
+body[data-project="hafta-11-not-listesi"] #yeni { flex: 1; min-width: 0; padding: 0.5rem 0.75rem; border: 2px solid #e6dccf; border-radius: 6px; font:
+inherit; }
+body[data-project="hafta-11-not-listesi"] button { padding: 0.5rem 1rem; border: 0; border-radius: 6px; background: #3b2a1e; color: #fff; font: inherit;
+cursor: pointer; }
+body[data-project="hafta-11-not-listesi"] #uyari { display: none; margin: 0.5rem 0 0; color: #b3261e; }
+body[data-project="hafta-11-not-listesi"] #liste { margin: 1rem 0; padding: 0; list-style: none; }
+body[data-project="hafta-11-not-listesi"] #liste li { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; padding: 0.6rem 0;
+border-bottom: 1px solid #e6dccf; }
+body[data-project="hafta-11-not-listesi"] #liste .metin { flex: 1; cursor: pointer; }
+body[data-project="hafta-11-not-listesi"] #liste li.bitti .metin { text-decoration: line-through; color: #8a7b6c; }
+body[data-project="hafta-11-not-listesi"] #liste .sil { padding: 0.25rem 0.6rem; background: #c8a27a; color: #2b2118; }
+body[data-project="hafta-11-not-listesi"] .durum { margin: 0; color: #6b5a4a; }
+
+/* Ana sayfaya dönüş bağlantısı - tüm proje sayfaları */
+.home-return {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 99999;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 11px 17px;
+  border-radius: 24px;
+  background: #49384d;
+  color: #fff !important;
+  font: 600 14px Arial, sans-serif;
+  text-decoration: none !important;
+  box-shadow: 0 3px 12px rgba(0,0,0,.18);
+}
+.home-return:hover { background: #a77b91; color: #fff !important; }
+@media (max-width: 600px) { .home-return { top: 8px; left: 8px; padding: 9px 13px; font-size: 12px; } }
+
+
+/* hafta3.html - hafta-3-deniz-alti */
+
+body[data-project="hafta-3-deniz-alti"] *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body[data-project="hafta-3-deniz-alti"] html{
+    scroll-behavior: smooth;
+}
+
+body[data-project="hafta-3-deniz-alti"]{
+    font-family: "Poppins", sans-serif;
+    color: #17384b;
+    background: #f3fbff;
+}
+
+body[data-project="hafta-3-deniz-alti"] header{
+    width: 100%;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #062f46;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+body[data-project="hafta-3-deniz-alti"] .logo{
+    font-size: 23px;
+    color: white;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+body[data-project="hafta-3-deniz-alti"] nav{
+    display: flex;
+    gap: 28px;
+}
+
+body[data-project="hafta-3-deniz-alti"] nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+
+body[data-project="hafta-3-deniz-alti"] nav a:hover{
+    color: #53d6e8;
+}
+
+body[data-project="hafta-3-deniz-alti"] .menu-btn{
+    display: none;
+    border: 0;
+    background: none;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+body[data-project="hafta-3-deniz-alti"] .hero{
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(0,30,52,.85), rgba(0,30,52,.15)),
+        url("https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=1800&q=90");
+    background-position: center;
+    background-size: cover;
+}
+
+body[data-project="hafta-3-deniz-alti"] .hero-content{
+    max-width: 650px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .small-title{
+    color: #00a9bd;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .hero .small-title{
+    color: #77f0f1;
+}
+
+body[data-project="hafta-3-deniz-alti"] .hero h1{
+    font-size: clamp(40px, 6vw, 70px);
+    line-height: 1.15;
+    margin: 22px 0;
+}
+
+body[data-project="hafta-3-deniz-alti"] .hero h1 span{
+    color: #55dce7;
+}
+
+body[data-project="hafta-3-deniz-alti"] .hero p{
+    max-width: 530px;
+    line-height: 1.9;
+    color: #e4f6fa;
+    margin-bottom: 30px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .main-btn{
+    display: inline-block;
+    padding: 14px 27px;
+    background: #00a9bd;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+body[data-project="hafta-3-deniz-alti"] .main-btn:hover{
+    background: #087b91;
+    transform: translateY(-3px);
+}
+
+body[data-project="hafta-3-deniz-alti"] .intro{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+    padding: 100px 10%;
+}
+
+body[data-project="hafta-3-deniz-alti"] .intro-image img{
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px #0a4d6430;
+}
+
+body[data-project="hafta-3-deniz-alti"] .intro-text h2, body[data-project="hafta-3-deniz-alti"] .protect-text h2{
+    font-size: 35px;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+body[data-project="hafta-3-deniz-alti"] .intro-text p, body[data-project="hafta-3-deniz-alti"] .protect-text p{
+    color: #607985;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .creatures{
+    padding: 85px 8%;
+    background: #e8f7fc;
+}
+
+body[data-project="hafta-3-deniz-alti"] .section-heading{
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .section-heading h2{
+    font-size: 35px;
+    margin: 12px 0;
+    color: #073b56;
+}
+
+body[data-project="hafta-3-deniz-alti"] .section-heading p{
+    color: #66808d;
+}
+
+body[data-project="hafta-3-deniz-alti"] .filters{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .filter{
+    border: 1px solid #00a9bd;
+    background: white;
+    color: #087b91;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: .3s;
+}
+
+body[data-project="hafta-3-deniz-alti"] .filter.active, body[data-project="hafta-3-deniz-alti"] .filter:hover{
+    background: #087b91;
+    color: white;
+}
+
+body[data-project="hafta-3-deniz-alti"] .search-area{
+    max-width: 430px;
+    margin: 0 auto 35px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .search-area input{
+    width: 100%;
+    padding: 14px 20px;
+    border: 1px solid #c8e2eb;
+    border-radius: 30px;
+    outline: none;
+    font-family: inherit;
+}
+
+body[data-project="hafta-3-deniz-alti"] .search-area input:focus{
+    border-color: #00a9bd;
+}
+
+body[data-project="hafta-3-deniz-alti"] .card-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .animal-card{
+    background: white;
+    border-radius: 17px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px #16445b12;
+    transition: .35s;
+}
+
+body[data-project="hafta-3-deniz-alti"] .animal-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px #16445b25;
+}
+
+body[data-project="hafta-3-deniz-alti"] .animal-card img{
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: .4s;
+}
+
+body[data-project="hafta-3-deniz-alti"] .animal-card:hover img{
+    transform: scale(1.04);
+}
+
+body[data-project="hafta-3-deniz-alti"] .card-info{
+    padding: 22px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .card-info span{
+    color: #00a9bd;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .card-info h3{
+    margin: 8px 0;
+    color: #073b56;
+}
+
+body[data-project="hafta-3-deniz-alti"] .card-info p{
+    color: #708692;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .detail-btn{
+    border: none;
+    background: none;
+    color: #008ca3;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+body[data-project="hafta-3-deniz-alti"] .no-result{
+    text-align: center;
+    color: #607985;
+    display: none;
+    padding: 30px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .ocean-facts{
+    padding: 85px 8%;
+}
+
+body[data-project="hafta-3-deniz-alti"] .fact-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .fact{
+    text-align: center;
+    background: white;
+    padding: 35px 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px #16445b12;
+}
+
+body[data-project="hafta-3-deniz-alti"] .fact div{
+    font-size: 45px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .fact h3{
+    margin: 15px 0 10px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .fact p{
+    color: #708692;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+body[data-project="hafta-3-deniz-alti"] .protect{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+    padding: 80px 10%;
+    background: #e8f7fc;
+}
+
+body[data-project="hafta-3-deniz-alti"] .protect-image img{
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .protect-text ul{
+    list-style: none;
+    line-height: 2.5;
+    color: #276579;
+    margin-top: 15px;
+}
+
+body[data-project="hafta-3-deniz-alti"] footer{
+    text-align: center;
+    padding: 45px 20px;
+    background: #062f46;
+    color: white;
+}
+
+body[data-project="hafta-3-deniz-alti"] footer h2{
+    margin-bottom: 10px;
+}
+
+body[data-project="hafta-3-deniz-alti"] footer p{
+    color: #c5e6ed;
+    font-size: 14px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .copyright{
+    margin-top: 25px;
+    font-size: 12px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .modal{
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background: #001b2bd9;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .modal.show{
+    display: flex;
+}
+
+body[data-project="hafta-3-deniz-alti"] .modal-box{
+    position: relative;
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 40px;
+    border-radius: 20px;
+    animation: appear .3s ease;
+}
+
+body[data-project="hafta-3-deniz-alti"] .modal-box h2{
+    color: #087b91;
+    margin-bottom: 15px;
+}
+
+body[data-project="hafta-3-deniz-alti"] .modal-box p{
+    color: #607985;
+    line-height: 1.9;
+}
+
+body[data-project="hafta-3-deniz-alti"] .close-modal{
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    border: none;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #087b91;
+}
+
+@keyframes appear {
+    body[data-project="hafta-3-deniz-alti"] from{opacity: 0; transform: translateY(20px);}
+    body[data-project="hafta-3-deniz-alti"] to{opacity: 1; transform: translateY(0);}
+}
+
+body[data-project="hafta-3-deniz-alti"] #topBtn{
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #00a9bd;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 23px;
+    cursor: pointer;
+    z-index: 90;
+}
+
+@media(max-width: 900px) {
+    body[data-project="hafta-3-deniz-alti"] .card-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    body[data-project="hafta-3-deniz-alti"] .intro, body[data-project="hafta-3-deniz-alti"] .protect{
+        gap: 30px;
+        padding: 65px 6%;
+    }
+}
+
+@media(max-width: 650px) {
+    body[data-project="hafta-3-deniz-alti"] header{
+        padding: 16px 5%;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] .menu-btn{
+        display: block;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] nav{
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #062f46;
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] nav.open{
+        display: flex;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] .hero{
+        min-height: 540px;
+        padding: 60px 7%;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] .intro, body[data-project="hafta-3-deniz-alti"] .protect{
+        grid-template-columns: 1fr;
+        padding: 60px 7%;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] .intro-image img, body[data-project="hafta-3-deniz-alti"] .protect-image img{
+        height: 260px;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] .card-grid, body[data-project="hafta-3-deniz-alti"] .fact-grid{
+        grid-template-columns: 1fr;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] .creatures, body[data-project="hafta-3-deniz-alti"] .ocean-facts{
+        padding: 65px 6%;
+    }
+
+    body[data-project="hafta-3-deniz-alti"] .section-heading h2, body[data-project="hafta-3-deniz-alti"] .intro-text h2, body[data-project="hafta-3-deniz-alti"] .protect-text h2{
+        font-size: 28px;
+    }
+}
+
+
+/* hafta4.html - hafta-4-kahve-kosesi */
+body[data-project="hafta-4-kahve-kosesi"] .bg-kahve{ background-color: #3b2a1e; }
+body[data-project="hafta-4-kahve-kosesi"] .bg-hero{ background-color: #c8a27a; }
+
+/* hafta5.html - hafta-5-kahve-sepeti */
+body[data-project="hafta-5-kahve-sepeti"] *, body[data-project="hafta-5-kahve-sepeti"] *::before, body[data-project="hafta-5-kahve-sepeti"] *::after{ box-sizing: border-box; }
+body[data-project="hafta-5-kahve-sepeti"]{
+ margin: 0;
+ font-family: system-ui, Arial, sans-serif;
+ line-height: 1.5;
+ color: #2b2118;
+ background: #faf6f1;
+}
+body[data-project="hafta-5-kahve-sepeti"] .kap{ width: min(100% - 2rem, 1100px); margin-inline: auto; }
+body[data-project="hafta-5-kahve-sepeti"] .ust{ background: #3b2a1e; color: #fff; }
+body[data-project="hafta-5-kahve-sepeti"] .ust .kap{
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 0.5rem;
+ padding: 1rem 0;
+}
+body[data-project="hafta-5-kahve-sepeti"] .logo{ font-size: 1.5rem; font-weight: 700; }
+body[data-project="hafta-5-kahve-sepeti"] .sepet{ display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem; }
+body[data-project="hafta-5-kahve-sepeti"] #temizle{ padding: 0.25rem 0.75rem; border: 0; border-radius: 6px; background: #c8a27a; cursor: pointer; }
+body[data-project="hafta-5-kahve-sepeti"] main{ padding: 2rem 0; }
+body[data-project="hafta-5-kahve-sepeti"] .kartlar{ display: grid; grid-template-columns: 1fr; gap: 1rem; }
+body[data-project="hafta-5-kahve-sepeti"] .kart{ background: #fff; padding: 1.25rem; border: 2px solid #e6dccf; border-radius: 12px; }
+body[data-project="hafta-5-kahve-sepeti"] .kart h3{ margin: 0 0 0.25rem; }
+body[data-project="hafta-5-kahve-sepeti"] .kart p{ margin: 0 0 0.75rem; }
+body[data-project="hafta-5-kahve-sepeti"] .ekle{ padding: 0.4rem 1rem; border: 0; border-radius: 6px; background: #3b2a1e; color: #fff; cursor:
+pointer; }
+body[data-project="hafta-5-kahve-sepeti"] .kart.secili{ border-color: #c8a27a; background: #fff7ec; }
+@media (min-width: 600px) {
+ body[data-project="hafta-5-kahve-sepeti"] .kartlar{ grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 900px) {
+ body[data-project="hafta-5-kahve-sepeti"] .ust .kap{ flex-direction: row; justify-content: space-between; }
+ body[data-project="hafta-5-kahve-sepeti"] .kartlar{ grid-template-columns: repeat(3, 1fr); }
+}
+body[data-project="hafta-5-kahve-sepeti"] .filtreler{ display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+body[data-project="hafta-5-kahve-sepeti"] .filtre{ padding: 0.4rem 1rem; border: 2px solid #3b2a1e; border-radius: 20px; background: #fff; cursor:
+pointer; }
+body[data-project="hafta-5-kahve-sepeti"] .filtre.aktif{ background: #3b2a1e; color: #fff; }
+body[data-project="hafta-5-kahve-sepeti"] .detay-dugme{ margin-left: 0.5rem; padding: 0.4rem 1rem; border: 2px solid #c8a27a; border-radius: 6px;
+background: #fff; cursor: pointer; }
+body[data-project="hafta-5-kahve-sepeti"] .detay{ display: none; margin: 0.75rem 0 0; color: #6b5a4a; }
+
+
+/* hafta6.html - hafta-6-isparta-gulleri */
+
+/* GENEL AYARLAR */
+
+body[data-project="hafta-6-isparta-gulleri"] *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"]{
+    font-family: "DM Sans", sans-serif;
+    color: #34312f;
+    background: #fffdfb;
+    line-height: 1.7;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] img{
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] a{
+    text-decoration: none;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .section{
+    padding: 100px 8%;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .small-title{
+    color: #a64d66;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .section-heading{
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .section-heading h2{
+    font-family: "Playfair Display", serif;
+    font-size: 40px;
+    color: #354b3d;
+    margin: 12px 0;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .section-heading p{
+    color: #777;
+}
+
+
+/* MENÜ */
+
+body[data-project="hafta-6-isparta-gulleri"] .header{
+    background: #fffdfb;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .navbar{
+    min-height: 75px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .logo{
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+    color: #a64d66;
+    font-weight: bold;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .logo span{
+    font-size: 25px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .nav-links{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .nav-links a{
+    color: #444;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .nav-links a:hover{
+    color: #bd617b;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .menu-btn{
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #a64d66;
+}
+
+
+/* ANA SAYFA */
+
+body[data-project="hafta-6-isparta-gulleri"] .hero{
+    height: 650px;
+    min-height: 550px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+
+    background:
+    linear-gradient(90deg,
+    rgba(20,35,24,0.80),
+    rgba(20,35,24,0.15)),
+    url("https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=2000&q=90");
+
+    background-size: cover;
+    background-position: center;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .hero-content{
+    max-width: 650px;
+    color: white;
+    animation: fadeIn 1.2s ease;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .hero-content .small-title{
+    color: #f5c5ce;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .hero-content h1{
+    font-family: "Playfair Display", serif;
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .hero-content p{
+    font-size: 17px;
+    max-width: 520px;
+    margin-bottom: 35px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .main-btn{
+    display: inline-block;
+    background: #a64d66;
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .main-btn:hover{
+    background: #753348;
+    transform: translateY(-3px);
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .main-btn span{
+    margin-left: 12px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .hero-bottom{
+    position: absolute;
+    bottom: 25px;
+    left: 10%;
+    right: 10%;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+
+/* TANIŞMA BÖLÜMÜ */
+
+body[data-project="hafta-6-isparta-gulleri"] .intro-content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .intro-image img{
+    height: 470px;
+    border-radius: 5px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .intro-text h3{
+    font-family: "Playfair Display", serif;
+    color: #354b3d;
+    font-size: 34px;
+    margin: 15px 0 20px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .intro-text p{
+    color: #777;
+    margin-bottom: 18px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .text-link{
+    display: inline-block;
+    margin-top: 10px;
+    color: #a64d66;
+    font-weight: bold;
+}
+
+
+/* BİLGİ KARTLARI */
+
+body[data-project="hafta-6-isparta-gulleri"] .facts{
+    background: #f7f1ed;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .fact-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .fact-card{
+    background: white;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 8px;
+    transition: 0.3s;
+    border-bottom: 3px solid transparent;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .fact-card:hover{
+    transform: translateY(-8px);
+    border-bottom-color: #a64d66;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.07);
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .fact-icon{
+    font-size: 40px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .fact-card h3{
+    color: #354b3d;
+    margin: 15px 0 10px;
+    font-family: "Playfair Display", serif;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .fact-card p{
+    font-size: 14px;
+    color: #777;
+}
+
+
+/* TARİHÇE */
+
+body[data-project="hafta-6-isparta-gulleri"] .history{
+    background: #fffdfb;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .history-content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .history-content h2{
+    font-family: "Playfair Display", serif;
+    font-size: 40px;
+    color: #354b3d;
+    margin: 20px 0;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .history-content p{
+    color: #777;
+    margin-bottom: 18px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .history-image img{
+    height: 430px;
+    border-radius: 6px;
+}
+
+
+/* HASAT */
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest{
+    background: #f7f1ed;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest-card{
+    background: white;
+    overflow: hidden;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest-card:hover{
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest-card img{
+    height: 220px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest-info{
+    padding: 25px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest-info span{
+    color: #a64d66;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest-info h3{
+    font-family: "Playfair Display", serif;
+    color: #354b3d;
+    margin: 10px 0;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .harvest-info p{
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* GÜL ÜRÜNLERİ */
+
+body[data-project="hafta-6-isparta-gulleri"] .products{
+    background: #fffdfb;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .product-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .product-card{
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .product-card:hover{
+    transform: translateY(-8px);
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .product-card img{
+    height: 280px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .product-info{
+    padding: 25px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .product-info h3{
+    font-family: "Playfair Display", serif;
+    color: #354b3d;
+    margin-bottom: 10px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .product-info p{
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* FOTOĞRAF GALERİSİ */
+
+body[data-project="hafta-6-isparta-gulleri"] .gallery{
+    background: #f7f1ed;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .gallery-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .gallery-grid img{
+    height: 280px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .gallery-grid img:hover{
+    transform: scale(1.03);
+    filter: brightness(0.85);
+}
+
+
+/* ISPARTA TANITIM */
+
+body[data-project="hafta-6-isparta-gulleri"] .city{
+    background:
+    linear-gradient(rgba(24,45,32,0.78), rgba(24,45,32,0.78)),
+    url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 130px 15%;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .city-content h2{
+    font-family: "Playfair Display", serif;
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .city-content p{
+    max-width: 750px;
+    margin: 15px auto;
+    color: #eeeeee;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .city .main-btn{
+    margin-top: 25px;
+}
+
+
+/* SIK SORULAN SORULAR */
+
+body[data-project="hafta-6-isparta-gulleri"] .faq-container{
+    max-width: 850px;
+    margin: auto;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .faq-item{
+    border-bottom: 1px solid #e8deda;
+    margin-bottom: 12px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .faq-question{
+    width: 100%;
+    background: white;
+    border: none;
+    padding: 22px 15px;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #354b3d;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .faq-question span{
+    font-size: 25px;
+    color: #a64d66;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .faq-answer{
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .faq-answer p{
+    padding: 0 15px 20px;
+    color: #777;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .faq-item.active .faq-answer{
+    max-height: 200px;
+}
+
+
+/* İLETİŞİM */
+
+body[data-project="hafta-6-isparta-gulleri"] .contact{
+    background: #f7f1ed;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .contact-form{
+    max-width: 650px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: white;
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .contact-form label{
+    font-weight: bold;
+    color: #354b3d;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .contact-form input, body[data-project="hafta-6-isparta-gulleri"] .contact-form textarea{
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .contact-form input:focus, body[data-project="hafta-6-isparta-gulleri"] .contact-form textarea:focus{
+    border-color: #a64d66;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .contact-form textarea{
+    resize: vertical;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] #formMessage{
+    color: #47734e;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+/* FOTOĞRAF BÜYÜTME */
+
+body[data-project="hafta-6-isparta-gulleri"] .lightbox{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.92);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    padding: 30px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .lightbox.show{
+    display: flex;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .lightbox img{
+    max-width: 850px;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .close-lightbox{
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    font-size: 45px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+
+/* YUKARI ÇIK */
+
+body[data-project="hafta-6-isparta-gulleri"] #backToTop{
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: #a64d66;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    display: none;
+    z-index: 999;
+    transition: 0.3s;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] #backToTop:hover{
+    background: #753348;
+    transform: translateY(-4px);
+}
+
+
+/* FOOTER */
+
+body[data-project="hafta-6-isparta-gulleri"] .footer{
+    background: #263b30;
+    color: white;
+    padding: 65px 8% 20px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .footer-content{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 40px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .footer h3{
+    font-family: "Playfair Display", serif;
+    color: #f1b8c6;
+    margin-bottom: 15px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .footer h4{
+    margin-bottom: 15px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .footer p, body[data-project="hafta-6-isparta-gulleri"] .footer a{
+    color: #d3d9d4;
+    font-size: 14px;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .footer a{
+    display: block;
+    margin: 10px 0;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .footer a:hover{
+    color: #f1b8c6;
+}
+
+body[data-project="hafta-6-isparta-gulleri"] .footer-bottom{
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #506155;
+}
+
+
+/* ANİMASYON */
+
+@keyframes fadeIn {
+    body[data-project="hafta-6-isparta-gulleri"] from{
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* TABLET UYUMLULUK */
+
+@media (max-width: 1000px) {
+
+    body[data-project="hafta-6-isparta-gulleri"] .fact-grid, body[data-project="hafta-6-isparta-gulleri"] .harvest-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .nav-links{
+        gap: 12px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .nav-links a{
+        font-size: 12px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .intro-content, body[data-project="hafta-6-isparta-gulleri"] .history-content{
+        gap: 30px;
+    }
+}
+
+
+/* TELEFON UYUMLULUK */
+
+@media (max-width: 700px) {
+
+    body[data-project="hafta-6-isparta-gulleri"] .navbar{
+        padding: 0 6%;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .menu-btn{
+        display: block;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .nav-links{
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #fffdfb;
+        flex-direction: column;
+        gap: 0;
+        display: none;
+        padding: 10px 6%;
+        box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .nav-links.active{
+        display: flex;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .nav-links li{
+        padding: 12px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .nav-links a{
+        font-size: 15px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .hero{
+        height: 600px;
+        padding: 0 7%;
+        background-position: center;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .hero-content h1{
+        font-size: 42px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .hero-content p{
+        font-size: 15px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .hero-bottom{
+        left: 7%;
+        right: 7%;
+        font-size: 9px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .section{
+        padding: 70px 6%;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .section-heading h2{
+        font-size: 31px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .intro-content, body[data-project="hafta-6-isparta-gulleri"] .history-content{
+        grid-template-columns: 1fr;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .intro-image img, body[data-project="hafta-6-isparta-gulleri"] .history-image img{
+        height: 300px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .intro-text h3, body[data-project="hafta-6-isparta-gulleri"] .history-content h2{
+        font-size: 30px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .fact-grid, body[data-project="hafta-6-isparta-gulleri"] .harvest-grid{
+        grid-template-columns: 1fr;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .product-grid{
+        grid-template-columns: 1fr;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .gallery-grid{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .gallery-grid img{
+        height: 170px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .city{
+        padding: 85px 7%;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .city-content h2{
+        font-size: 34px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .contact-form{
+        padding: 22px;
+    }
+
+    body[data-project="hafta-6-isparta-gulleri"] .footer-content{
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+}
+
+
+/* hafta7.html - hafta-7-son */
+
+body[data-project="hafta-7-son"] *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body[data-project="hafta-7-son"] :root{
+    --pembe: #e7a0bd;
+    --koyu: #b95e86;
+    --acik: #fff1f6;
+    --yazi: #594650;
+}
+
+body[data-project="hafta-7-son"]{
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #fffafd;
+    color: var(--yazi);
+}
+
+/* MENÜ */
+
+body[data-project="hafta-7-son"] header{
+    background: white;
+    padding: 23px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    box-shadow: 0 3px 15px #e9c5d633;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+body[data-project="hafta-7-son"] .logo{
+    color: var(--koyu);
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+body[data-project="hafta-7-son"] .logo span{
+    color: #e6a5bf;
+}
+
+body[data-project="hafta-7-son"] nav{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+body[data-project="hafta-7-son"] nav a{
+    text-decoration: none;
+    color: #604a55;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+body[data-project="hafta-7-son"] nav a:hover{
+    color: #d36e9b;
+}
+
+/* ANA SAYFA */
+
+body[data-project="hafta-7-son"] .hero{
+    min-height: 580px;
+    background:
+        linear-gradient(90deg, rgba(255,240,246,.96),
+        rgba(255,240,246,.55), rgba(255,240,246,.05)),
+        url("https://m.esteelauder.co.uk/media/export/cms_2.0/discover/AERIN_Rose_Ritual/GLO265-Discover-AERIN_January_Article-main.jpg")
+        center 48% / cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+}
+
+body[data-project="hafta-7-son"] .hero-yazi{
+    max-width: 570px;
+}
+
+body[data-project="hafta-7-son"] .etiket{
+    color: #b95e86;
+    font-size: 13px;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+body[data-project="hafta-7-son"] .hero h1{
+    color: #9e4c70;
+    font-family: Georgia, serif;
+    font-size: 62px;
+    line-height: 1.2;
+    margin: 22px 0;
+}
+
+body[data-project="hafta-7-son"] .hero-yazi p{
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    max-width: 430px;
+}
+
+body[data-project="hafta-7-son"] .buton{
+    display: inline-block;
+    background: #cf7fa1;
+    color: white;
+    text-decoration: none;
+    padding: 15px 38px;
+    border-radius: 30px;
+    transition: .3s;
+    font-weight: bold;
+}
+
+body[data-project="hafta-7-son"] .buton:hover{
+    background: #a94d76;
+    transform: translateY(-4px);
+}
+
+/* TANITIM */
+
+body[data-project="hafta-7-son"] .tanitim{
+    background: white;
+    text-align: center;
+    padding: 75px 10%;
+}
+
+body[data-project="hafta-7-son"] .tanitim span{
+    color: #d184a5;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+body[data-project="hafta-7-son"] .tanitim h2{
+    color: #ae587f;
+    font-family: Georgia, serif;
+    font-size: 33px;
+    margin: 20px 0;
+}
+
+body[data-project="hafta-7-son"] .tanitim p{
+    max-width: 800px;
+    margin: auto;
+    line-height: 2;
+    font-size: 16px;
+}
+
+/* BÖLÜMLER */
+
+body[data-project="hafta-7-son"] .bolum{
+    padding: 80px 7%;
+    text-align: center;
+    background: #fffafd;
+}
+
+body[data-project="hafta-7-son"] .pembe{
+    background: #fff0f5;
+}
+
+body[data-project="hafta-7-son"] .baslik{
+    margin-bottom: 45px;
+}
+
+body[data-project="hafta-7-son"] .baslik span{
+    color: #d184a5;
+    font-size: 12px;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+body[data-project="hafta-7-son"] .baslik h2{
+    color: #ae587f;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+body[data-project="hafta-7-son"] .baslik p{
+    color: #846f7a;
+    font-size: 16px;
+}
+
+/* KARTLAR */
+
+body[data-project="hafta-7-son"] .kartlar{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+body[data-project="hafta-7-son"] .kart{
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 22px #d99ab51c;
+    transition: .4s;
+    text-align: left;
+}
+
+body[data-project="hafta-7-son"] .kart:hover{
+    transform: translateY(-9px);
+    box-shadow: 0 12px 30px #d99ab544;
+}
+
+body[data-project="hafta-7-son"] .kart img{
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    display: block;
+    transition: .5s;
+}
+
+body[data-project="hafta-7-son"] .kart:hover img{
+    transform: scale(1.04);
+}
+
+body[data-project="hafta-7-son"] .kart h3{
+    color: #b95e86;
+    font-size: 21px;
+    padding: 20px 22px 8px;
+}
+
+body[data-project="hafta-7-son"] .kart p{
+    color: #786772;
+    line-height: 1.8;
+    font-size: 15px;
+    padding: 0 22px 25px;
+}
+
+/* MAKYAJ */
+
+body[data-project="hafta-7-son"] .makyaj-alani{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+    max-width: 1100px;
+    margin: auto;
+    text-align: left;
+}
+
+body[data-project="hafta-7-son"] .makyaj-alani img{
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px #d99ab533;
+}
+
+body[data-project="hafta-7-son"] .makyaj-yazi h3{
+    color: #b95e86;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+body[data-project="hafta-7-son"] .makyaj-yazi p{
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+body[data-project="hafta-7-son"] .makyaj-yazi ul{
+    list-style: none;
+}
+
+body[data-project="hafta-7-son"] .makyaj-yazi li{
+    padding: 13px 0;
+    border-bottom: 1px solid #f1d5e1;
+    color: #765a68;
+}
+
+/* ALT SÖZ */
+
+body[data-project="hafta-7-son"] .soz{
+    background: linear-gradient(120deg, #eab4ca, #c87599);
+    text-align: center;
+    color: white;
+    padding: 75px 15px;
+}
+
+body[data-project="hafta-7-son"] .soz h2{
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+body[data-project="hafta-7-son"] .soz p{
+    font-size: 17px;
+}
+
+/* FOOTER */
+
+body[data-project="hafta-7-son"] footer{
+    text-align: center;
+    padding: 50px 20px;
+    background: white;
+}
+
+body[data-project="hafta-7-son"] footer h2{
+    color: #b95e86;
+    font-size: 28px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+body[data-project="hafta-7-son"] footer p{
+    color: #806b76;
+    margin: 12px 0;
+}
+
+body[data-project="hafta-7-son"] .copyright{
+    border-top: 1px solid #f1dce5;
+    padding-top: 20px;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    body[data-project="hafta-7-son"] header{
+        justify-content: center;
+    }
+
+    body[data-project="hafta-7-son"] nav{
+        justify-content: center;
+    }
+
+    body[data-project="hafta-7-son"] .kartlar{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    body[data-project="hafta-7-son"] .hero h1{
+        font-size: 48px;
+    }
+}
+
+/* TELEFON */
+
+@media (max-width: 600px) {
+    body[data-project="hafta-7-son"] .hero{
+        min-height: 450px;
+        padding: 45px 7%;
+        background-position: 60% center;
+    }
+
+    body[data-project="hafta-7-son"] .hero h1{
+        font-size: 39px;
+    }
+
+    body[data-project="hafta-7-son"] .hero-yazi p{
+        font-size: 15px;
+    }
+
+    body[data-project="hafta-7-son"] .kartlar, body[data-project="hafta-7-son"] .makyaj-alani{
+        grid-template-columns: 1fr;
+    }
+
+    body[data-project="hafta-7-son"] .makyaj-alani img{
+        height: 300px;
+    }
+
+    body[data-project="hafta-7-son"] .baslik h2{
+        font-size: 29px;
+    }
+
+    body[data-project="hafta-7-son"] nav{
+        gap: 13px;
+    }
+
+    body[data-project="hafta-7-son"] nav a{
+        font-size: 12px;
+    }
+
+    body[data-project="hafta-7-son"] .logo{
+        font-size: 23px;
+    }
+}
+
+
+/* hafta9.html - hafta-9-urun-sayfasi */
+
+/* GENEL SAYFA AYARLARI */
+
+body[data-project="hafta-9-urun-sayfasi"] html{
+    scroll-behavior: smooth;
+}
+
+body[data-project="hafta-9-urun-sayfasi"]{
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] section{
+    scroll-margin-top: 70px;
+}
+
+
+/* ÜST MENÜ */
+
+body[data-project="hafta-9-urun-sayfasi"] .navbar-brand{
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .nav-link{
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .nav-link:hover{
+    color: #0d6efd;
+}
+
+
+/* SLAYT ALANI */
+
+body[data-project="hafta-9-urun-sayfasi"] .slide{
+    height: 70vh;
+    min-height: 360px;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .slide-one{
+    background: linear-gradient(135deg, #09203f, #537895);
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .slide-two{
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .slide-three{
+    background: linear-gradient(135deg, #134e5e, #71b280);
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .carousel-caption{
+    bottom: 25%;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .carousel-caption h2{
+    text-shadow: 2px 2px 5px #000000;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .carousel-caption p{
+    font-size: 20px;
+    text-shadow: 1px 1px 4px #000000;
+}
+
+
+/* BÖLÜM BAŞLIKLARI */
+
+body[data-project="hafta-9-urun-sayfasi"] section h2{
+    font-weight: bold;
+    color: #12345a;
+}
+
+
+/* ÜRÜN ÖZELLİKLERİ */
+
+body[data-project="hafta-9-urun-sayfasi"] #ozellikler .col{
+    padding: 20px;
+    transition: 0.3s;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] #ozellikler .col:hover{
+    transform: translateY(-8px);
+}
+
+body[data-project="hafta-9-urun-sayfasi"] #ozellikler i{
+    font-size: 45px;
+}
+
+
+/* FİYAT KARTLARI */
+
+body[data-project="hafta-9-urun-sayfasi"] .card{
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .card-header{
+    font-weight: bold;
+    padding: 15px;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .card-body h3{
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .card-body li{
+    padding: 8px;
+}
+
+
+/* KARŞILAŞTIRMA TABLOSU */
+
+body[data-project="hafta-9-urun-sayfasi"] .table{
+    border: 1px solid #dddddd;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .table th, body[data-project="hafta-9-urun-sayfasi"] .table td{
+    padding: 15px;
+}
+
+
+/* SIK SORULAN SORULAR */
+
+body[data-project="hafta-9-urun-sayfasi"] .accordion-button{
+    font-weight: bold;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .accordion-button:not(.collapsed){
+    background-color: #dceaff;
+    color: #0d6efd;
+}
+
+
+/* FOOTER */
+
+body[data-project="hafta-9-urun-sayfasi"] footer a{
+    text-decoration: none;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] footer a:hover{
+    text-decoration: underline;
+    color: #ffc107 !important;
+}
+
+
+/* SİPARİŞ FORMU */
+
+body[data-project="hafta-9-urun-sayfasi"] .modal-content{
+    border-radius: 15px;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .modal-header{
+    background-color: #0d6efd;
+    color: white;
+}
+
+body[data-project="hafta-9-urun-sayfasi"] .modal-header .btn-close{
+    filter: brightness(0) invert(1);
+}
+
+
+/* MOBİL UYUMLULUK */
+
+@media (max-width: 768px) {
+
+    body[data-project="hafta-9-urun-sayfasi"] .slide{
+        height: 400px;
+    }
+
+    body[data-project="hafta-9-urun-sayfasi"] .carousel-caption{
+        bottom: 20%;
+    }
+
+    body[data-project="hafta-9-urun-sayfasi"] .carousel-caption h2{
+        font-size: 28px;
+    }
+
+    body[data-project="hafta-9-urun-sayfasi"] .carousel-caption p{
+        font-size: 16px;
+    }
+
+    body[data-project="hafta-9-urun-sayfasi"] section h2{
+        font-size: 25px;
+    }
+
+}
+
+
+/* hafta11.html - hafta-11-not-listesi */
+body[data-project="hafta-11-not-listesi"] *, body[data-project="hafta-11-not-listesi"] *::before, body[data-project="hafta-11-not-listesi"] *::after{ box-sizing: border-box; }
+body[data-project="hafta-11-not-listesi"]{
+ margin: 0;
+ padding: 1rem;
+ font-family: system-ui, Arial, sans-serif;
+ line-height: 1.5;
+ color: #2b2118;
+ background: #faf6f1;
+}
+body[data-project="hafta-11-not-listesi"] .kutu{ width: min(100%, 560px); margin: 2rem auto; padding: 1.5rem; background: #fff; border: 2px solid
+#e6dccf; border-radius: 12px; }
+body[data-project="hafta-11-not-listesi"] h1{ margin: 0 0 1rem; font-size: 1.6rem; }
+body[data-project="hafta-11-not-listesi"] #form{ display: flex; gap: 0.5rem; }
+body[data-project="hafta-11-not-listesi"] #yeni{ flex: 1; min-width: 0; padding: 0.5rem 0.75rem; border: 2px solid #e6dccf; border-radius: 6px; font:
+inherit; }
+body[data-project="hafta-11-not-listesi"] button{ padding: 0.5rem 1rem; border: 0; border-radius: 6px; background: #3b2a1e; color: #fff; font: inherit;
+cursor: pointer; }
+body[data-project="hafta-11-not-listesi"] #uyari{ display: none; margin: 0.5rem 0 0; color: #b3261e; }
+body[data-project="hafta-11-not-listesi"] #liste{ margin: 1rem 0; padding: 0; list-style: none; }
+body[data-project="hafta-11-not-listesi"] #liste li{ display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; padding: 0.6rem 0;
+border-bottom: 1px solid #e6dccf; }
+body[data-project="hafta-11-not-listesi"] #liste .metin{ flex: 1; cursor: pointer; }
+body[data-project="hafta-11-not-listesi"] #liste li.bitti .metin{ text-decoration: line-through; color: #8a7b6c; }
+body[data-project="hafta-11-not-listesi"] #liste .sil{ padding: 0.25rem 0.6rem; background: #c8a27a; color: #2b2118; }
+body[data-project="hafta-11-not-listesi"] .durum{ margin: 0; color: #6b5a4a; }
+
+/* PROJE SAYFALARI GENEL TASARIMI */
+body[data-project] { font-family: Arial, sans-serif; margin:0; padding:28px; background:#f5f7fb; color:#263238; line-height:1.6; }
+body[data-project] .home-return { display:inline-block; margin:0 0 20px; padding:10px 17px; background:#263b63; color:#fff; border-radius:8px; text-decoration:none; font-weight:bold; }
+body[data-project] .home-return:hover { background:#42649a; }
+body[data-project="hafta-1-patiler"] { background:#fff8f3; color:#45352f; }
+body[data-project="hafta-1-patiler"] h1, body[data-project="hafta-1-patiler"] h2 { color:#925c46; }
+body[data-project="hafta-1-patiler"] a:not(.home-return) { color:#a34f35; }
+body[data-project="hafta-2-html-taglari"] { background:#f3f7ff; }
+body[data-project="hafta-2-html-taglari"] h1 { color:#234c86; }
+
+
+/* Pati Rehberi - iç/dış bağlantılar, galeri ve dönüş butonu */
+body[data-project="hafta-1-patiler"] {
+    padding: 76px 6% 30px !important;
+    background: #fff8f3;
+    color: #45352f;
+}
+body[data-project="hafta-1-patiler"] .home-return {
+    position: fixed !important;
+    top: 14px !important;
+    left: 14px !important;
+    z-index: 99999 !important;
+    display: inline-flex !important;
+    margin: 0 !important;
+    padding: 11px 18px !important;
+    border-radius: 25px !important;
+    background: #49384d !important;
+    color: #fff !important;
+    text-decoration: none !important;
+    font-weight: 700 !important;
+    box-shadow: 0 4px 14px rgba(0,0,0,.18);
+}
+body[data-project="hafta-1-patiler"] .home-return:hover {
+    background: #a34f35 !important;
+    transform: translateY(-1px);
+}
+body[data-project="hafta-1-patiler"] .pati-container {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+body[data-project="hafta-1-patiler"] .pati-header {
+    text-align: center;
+    padding: 30px 20px;
+    background: #f5e5dc;
+    border-radius: 18px;
+    margin-bottom: 22px;
+}
+body[data-project="hafta-1-patiler"] .pati-header h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin-bottom: 8px;
+}
+body[data-project="hafta-1-patiler"] .pati-header h2 {
+    margin-bottom: 12px;
+}
+body[data-project="hafta-1-patiler"] .pati-menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px;
+    margin-bottom: 22px;
+    background: #49384d;
+    border-radius: 14px;
+}
+body[data-project="hafta-1-patiler"] .pati-menu a {
+    color: #fff !important;
+    text-decoration: none;
+    padding: 9px 14px;
+    border-radius: 20px;
+}
+body[data-project="hafta-1-patiler"] .pati-menu a:hover {
+    background: #a77b91;
+}
+body[data-project="hafta-1-patiler"] .pati-section {
+    background: #fff;
+    padding: 25px;
+    border-radius: 16px;
+    margin: 20px 0;
+    box-shadow: 0 4px 16px rgba(70,45,35,.07);
+    scroll-margin-top: 25px;
+}
+body[data-project="hafta-1-patiler"] .pati-section h2 {
+    margin: 0 0 14px;
+}
+body[data-project="hafta-1-patiler"] .pati-section p,
+body[data-project="hafta-1-patiler"] .pati-section li {
+    line-height: 1.8;
+}
+body[data-project="hafta-1-patiler"] .pati-section a {
+    color: #a34f35;
+    font-weight: 600;
+}
+body[data-project="hafta-1-patiler"] .pati-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+}
+body[data-project="hafta-1-patiler"] .pati-gallery figure {
+    margin: 0;
+    overflow: hidden;
+    border-radius: 13px;
+    background: #f5e5dc;
+}
+body[data-project="hafta-1-patiler"] .pati-gallery img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform .25s ease;
+}
+body[data-project="hafta-1-patiler"] .pati-gallery img:hover {
+    transform: scale(1.04);
+}
+body[data-project="hafta-1-patiler"] .pati-footer {
+    text-align: center;
+    padding: 22px;
+    color: #fff;
+    background: #49384d;
+    border-radius: 14px;
+}
+@media (max-width: 600px) {
+    body[data-project="hafta-1-patiler"] { padding: 70px 14px 20px !important; }
+    body[data-project="hafta-1-patiler"] .pati-section { padding: 18px; }
+}

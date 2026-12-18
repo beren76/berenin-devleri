@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<html lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Deniz Altı Dünyası</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="stil.css" rel="stylesheet"/></head>
+<body data-project="hafta-3-deniz-alti"><a class="home-return" href="index.html">⌂ Ana Sayfaya Dön</a>
+
+<header>
+<a class="logo" href="#">🌊 Mavi Dünya</a>
+<nav id="menu">
+<a href="#anasayfa">Ana Sayfa</a>
+<a href="#kesfet">Canlılar</a>
+<a href="#bilgi">Denizler</a>
+<a href="#koruma">Koruma</a>
+</nav>
+<button class="menu-btn" id="menuBtn">☰</button>
+</header>
+<section class="hero" id="anasayfa">
+<div class="hero-content">
+<span class="small-title">OKYANUSLARIN GİZEMLİ DÜNYASI</span>
+<h1>Deniz Altının<br/><span>Büyülü Dünyasını</span><br/>Keşfet!</h1>
+<p>Rengârenk mercanlardan dev balinalara kadar okyanusların eşsiz güzelliklerini keşfetmeye hazır mısın?</p>
+<a class="main-btn" href="#kesfet">Keşfetmeye Başla ↓</a>
+</div>
+</section>
+<section class="intro" id="bilgi">
+<div class="intro-image">
+<img alt="Deniz altında dalış" src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"/>
+</div>
+<div class="intro-text">
+<span class="small-title">OKYANUSLARI TANIYALIM</span>
+<h2>Denizlerin Derinliklerinde Bambaşka Bir Yaşam Var</h2>
+<p>Denizler ve okyanuslar, milyonlarca farklı canlıya ev sahipliği yapan büyüleyici yaşam alanlarıdır. Küçücük balıklardan devasa balinalara kadar pek çok canlı bu dünyada yaşar.</p>
+<p>Deniz altı dünyası yalnızca güzelliğiyle değil, doğanın dengesi için taşıdığı önemle de dikkat çeker.</p>
+</div>
+</section>
+<section class="creatures" id="kesfet">
+<div class="section-heading">
+<span class="small-title">SU ALTI CANLILARI</span>
+<h2>Deniz Altının Sakinleri</h2>
+<p>Fotoğraflara tıklayarak canlılar hakkında daha fazla bilgi öğrenebilirsin.</p>
+</div>
+<div class="filters">
+<button class="filter active" data-filter="all">Tümü</button>
+<button class="filter" data-filter="memeli">Deniz Memelileri</button>
+<button class="filter" data-filter="balik">Balıklar</button>
+<button class="filter" data-filter="diger">Diğer Canlılar</button>
+</div>
+<div class="search-area">
+<input id="searchInput" placeholder="Bir deniz canlısı ara..." type="text"/>
+</div>
+<div class="card-grid">
+<article class="animal-card" data-category="memeli" data-name="yunus">
+<img alt="Yunus" src="https://images.unsplash.com/photo-1607153333879-c174d265f1d2?auto=format&amp;fit=crop&amp;w=800&amp;q=85"/>
+<div class="card-info">
+<span>DENİZ MEMELİSİ</span>
+<h3>Yunuslar</h3>
+<p>Zeki ve sosyal deniz canlıları.</p>
+<button class="detail-btn" data-info="Yunuslar, yüksek zekâları ve sosyal davranışlarıyla tanınan deniz memelileridir. Sesler çıkararak birbirleriyle iletişim kurar, gruplar hâlinde yaşarlar." data-title="Yunuslar">Detayları Gör →</button>
+</div>
+</article>
+<article class="animal-card" data-category="balik" data-name="kopek baligi">
+<img alt="Köpek balığı" src="https://images.unsplash.com/photo-1560275619-4662e36fa65c?auto=format&amp;fit=crop&amp;w=800&amp;q=85"/>
+<div class="card-info">
+<span>DENİZ BALIĞI</span>
+<h3>Köpek Balıkları</h3>
+<p>Okyanusların güçlü avcıları.</p>
+<button class="detail-btn" data-info="Köpek balıkları, deniz ekosisteminde önemli bir yere sahip balıklardır. Farklı türleri bulunur ve çoğu deniz canlılarıyla beslenir. Her köpek balığı insan için tehlikeli değildir." data-title="Köpek Balıkları">Detayları Gör →</button>
+</div>
+</article>
+<article class="animal-card" data-category="diger" data-name="deniz kaplumbagasi">
+<img alt="Deniz kaplumbağası" src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&amp;fit=crop&amp;w=800&amp;q=85"/>
+<div class="card-info">
+<span>DENİZ SÜRÜNGENİ</span>
+<h3>Deniz Kaplumbağaları</h3>
+<p>Denizlerin uzun yolculuk yapan sakinleri.</p>
+<button class="detail-btn" data-info="Deniz kaplumbağaları yaşamlarının büyük bölümünü denizde geçirir. Yumurtalarını bırakmak için kumsallara çıkarlar. Plastik atıklar ve yaşam alanlarının kaybı onlar için büyük tehditlerdir." data-title="Deniz Kaplumbağaları">Detayları Gör →</button>
+</div>
+</article>
+<article class="animal-card" data-category="memeli" data-name="balina">
+<img alt="Balina" src="https://images.unsplash.com/photo-1568430462989-44163eb1752f?auto=format&amp;fit=crop&amp;w=800&amp;q=85"/>
+<div class="card-info">
+<span>DENİZ MEMELİSİ</span>
+<h3>Balinalar</h3>
+<p>Okyanusların dev canlıları.</p>
+<button class="detail-btn" data-info="Balinalar, dünyanın en büyük hayvanları arasında yer alır. Bazı türleri çok uzun mesafeler boyunca göç eder. Seslerle iletişim kurmaları ve yavrularına bakmalarıyla bilinirler." data-title="Balinalar">Detayları Gör →</button>
+</div>
+</article>
+<article class="animal-card" data-category="diger" data-name="ahtapot">
+<img alt="Deniz altında ahtapot" src="https://images.unsplash.com/photo-1642702020632-7b15c5c67a21?auto=format&amp;fit=crop&amp;fm=jpg&amp;w=800&amp;q=85"/>
+<div class="card-info">
+<span>OMURGASIZ CANLI</span>
+<h3>Ahtapotlar</h3>
+<p>Renk değiştirebilen zeki canlılar.</p>
+<button class="detail-btn" data-info="Ahtapotların sekiz kolu vardır. Renk ve dokularını değiştirerek çevrelerine uyum sağlayabilirler. Problem çözme yetenekleriyle dikkat çekerler." data-title="Ahtapotlar">Detayları Gör →</button>
+</div>
+</article>
+<article class="animal-card" data-category="balik" data-name="palyaço baligi">
+<img alt="Renkli tropikal balıklar" src="https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&amp;fit=crop&amp;w=800&amp;q=85"/>
+<div class="card-info">
+<span>DENİZ BALIĞI</span>
+<h3>Renkli Balıklar</h3>
+<p>Mercan resiflerinin renkli sakinleri.</p>
+<button class="detail-btn" data-info="Tropikal denizlerde yaşayan balıklar, parlak renkleri ve farklı şekilleriyle dikkat çeker. Birçoğu mercan resiflerini yaşam alanı olarak kullanır." data-title="Tropikal Balıklar">Detayları Gör →</button>
+</div>
+</article>
+</div>
+<p class="no-result" id="noResult">Aradığın canlı bulunamadı.</p>
+</section>
+<section class="ocean-facts">
+<div class="section-heading">
+<span class="small-title">BİLİYOR MUYDUN?</span>
+<h2>Okyanuslar Hakkında İlginç Bilgiler</h2>
+</div>
+<div class="fact-grid">
+<div class="fact"><div>🌍</div><h3>Devasa Yaşam Alanı</h3><p>Okyanuslar gezegenimizin büyük bir bölümünü kaplar.</p></div>
+<div class="fact"><div>🐠</div><h3>Canlı Çeşitliliği</h3><p>Denizlerde çok sayıda farklı canlı türü yaşar.</p></div>
+<div class="fact"><div>🌊</div><h3>İklim Dengesi</h3><p>Okyanuslar Dünya'nın iklim sisteminde önemli rol oynar.</p></div>
+</div>
+</section>
+<section class="protect" id="koruma">
+<div class="protect-image">
+<img alt="Berrak masmavi deniz" src="https://images.pexels.com/photos/11624201/pexels-photo-11624201.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000"/>
+</div>
+<div class="protect-text">
+<span class="small-title">GELECEĞİMİZ İÇİN</span>
+<h2>Denizlerimizi Birlikte Koruyalım!</h2>
+<p>Deniz kirliliği, plastik atıklar ve iklim değişikliği deniz canlılarının yaşamını tehdit eder. Küçük alışkanlıklarımızı değiştirerek büyük farklar yaratabiliriz.</p>
+<ul>
+<li>✓ Plastik kullanımını azalt.</li>
+<li>✓ Çöplerini denize ve doğaya atma.</li>
+<li>✓ Deniz canlılarının yaşam alanlarını koru.</li>
+<li>✓ Çevrendekileri bilinçlendir.</li>
+</ul>
+</div>
+</section>
+<footer>
+<h2>🌊 Mavi Dünya</h2>
+<p>Deniz altının güzelliklerini keşfet, doğayı koru.</p>
+<p class="copyright">© 2026 Deniz Altı Dünyası | Bilgilendirme ve keşif sitesi</p>
+</footer>
+<div class="modal" id="infoModal">
+<div class="modal-box">
+<button class="close-modal" id="closeModal">×</button>
+<h2 id="modalTitle"></h2>
+<p id="modalInfo"></p>
+</div>
+</div>
+<button id="topBtn" title="Yukarı çık">↑</button>
+
+<script src="script.js"></script></body>
+</html>
